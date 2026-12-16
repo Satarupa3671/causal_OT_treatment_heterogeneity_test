@@ -1,0 +1,9 @@
+"cell_id","n","m","ratio","copula_treated","mechanism","regime","depletion","delta","alternative","map","proposed","cdf","cdf_l2","joint_quantile_wald","known_map","omit_control","qte","boot_ks","boot_cvm"
+"confirm_003",300,300,1,0.99,3,"skewness_null",0,0,"null","additive",0.0515,0.068,0.063,0.051,0.056,0.6705,0.0415,0.001,5e-04
+"confirm_004",300,300,1,0.99,3,"skewness_change",0.5,0.5,"polynomial_shape","additive",0.251,0.119,0.189,0.102,0.933,0.9145,0.0975,0.0035,0.004
+"confirm_007",300,1800,6,0.99,3,"skewness_null",0,0,"null","additive",0.0475,0.048,0.054,0.0415,0.044,0.166,0.022,0,0
+"confirm_008",300,1800,6,0.99,3,"skewness_change",0.5,0.5,"polynomial_shape","additive",0.7415,0.2195,0.473,0.202,0.9335,0.905,0.125,0.008,0.022
+"confirm_019",300,300,1,0.99,3,"skewness_null",0,0,"null","nonlinear",0.05,0.0705,0.058,0.05,0.048,0.7415,0.0395,0.001,0
+"confirm_020",300,300,1,0.99,3,"skewness_change",0.5,0.5,"polynomial_shape","nonlinear",0.233,0.107,0.1575,0.1135,0.936,0.917,0.098,0.0065,0.0055
+"confirm_023",300,1800,6,0.99,3,"skewness_null",0,0,"null","nonlinear",0.045,0.0495,0.0565,0.042,0.0405,0.208,0.0115,0,0
+"confirm_024",300,1800,6,0.99,3,"skewness_change",0.5,0.5,"polynomial_shape","nonlinear",0.6925,0.225,0.457,0.222,0.9415,0.905,0.1275,0.0055,0.0265

@@ -1,0 +1,18 @@
+Study: r2; replications per cell: 2000; bootstrap draws B = 999; alpha = 0.05
+Cells complete: 8 of 8
+Replay, qte statistic on every panel: maximum relative gap 5.09e-15 (tolerance 1e-10)
+Replay, kernel statistic on replication 1 of each cell: 8 of 8 within 1e-10 (max gap 3.89e-16)
+boot_ks unavailable panels: 0; boot_cvm unavailable panels: 0; panels with excluded levels: 0
+Seconds per replication: mean 0.069, max 0.130; total 0.3 core-hours
+
+Null rejection over all null cells (pooled):
+  proposed  0.0485  (8000 panels)
+  cdf       0.0590  (8000 panels)
+  qte       0.0286  (8000 panels)
+  cdf_l2    0.0579  (8000 panels)
+  boot_ks   0.0005  (8000 panels)
+  boot_cvm  0.0001  (8000 panels)
+
+Proposed minus bootstrap band, alternatives (mean over cells; range):
+  proposed - boot_cvm    mean 0.4650, range [0.2275, 0.7195]
+  proposed - boot_ks     mean 0.4736, range [0.2265, 0.7335]

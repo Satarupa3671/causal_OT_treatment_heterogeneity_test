@@ -1,0 +1,17 @@
+Study: B
+Profile: B_paper
+Fingerprint: 6b919cab8cdb9c81026180e90b9d2750
+R: R version 4.6.2 (2026-10-29)
+Master seed: 50361120
+Replications per cell: 2000
+Reference draws (Gaussian / chi-square): 4999 / 4999
+Cells in design: 144 ; selected in the last run: 144
+Checkpoint tasks completed: 14400 of 14400
+All applicable cell-method results complete: TRUE
+Method rows: 2880000 ; errors: 0 ; unsupported: 0
+New methods: energy (W = Lebesgue), cvm_normal (W = N(3,1)) and laplace are covered by Prop. S.5.12;
+cvm_obs uses the random plug-in weight dF_obs and is outside the literal statement (fixed W).
+Rejection differences in paired_differences.csv are comparison minus proposed (frozen convention);
+paired_proposed_minus_comparison.csv gives proposed minus comparison with reversed intervals.
+omit_control is inapplicable in these mechanism cells (frozen runner): its rows are status 'unavailable'.
+STATUS: COMPLETE

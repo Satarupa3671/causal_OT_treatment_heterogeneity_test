@@ -1,0 +1,8 @@
+Profile: confirm
+Fingerprint: 18bd6049aca171cb97325c6bc47ebe38
+Full portable design complete: FALSE
+Selected cell IDs: confirm_003,confirm_004,confirm_007,confirm_008,confirm_019,confirm_020,confirm_023,confirm_024
+All selected cell-methods complete: TRUE
+Interpret omit_control as deliberately incomplete uncertainty, never a valid comparator.
+known_map is a diagnostic with access to the true population map.
+joint_quantile_wald is a paired finite-quantile adaptation, not a published panel-global replication.

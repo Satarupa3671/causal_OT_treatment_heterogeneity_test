@@ -1,0 +1,32 @@
+Bootstrap band, matched level (m = 6n): power 0.3260 and 0.3550
+Main study: proposed null frequency over the 54 zero-intensity settings, range 0.0395 to 0.0840
+Main study, skewness, t = 0.5, m = 6n, rho = 0.99, n = 100: proposed 0.2365, distribution max 0.0895, quantile max 0.0145, integrated 0.1665
+Main study, skewness, t = 0.5, m = 6n, rho = 0.99, n = 300: proposed 0.7215, distribution max 0.2465, quantile max 0.1570, integrated 0.4960
+Main study, skewness, t = 0.5, m = 6n, rho = 0.99, n = 600: proposed 0.9740, distribution max 0.4515, quantile max 0.4310, integrated 0.8405
+Proposed minus integrated, skewness, rho = 0.99, m = 6n, n = 300: 0.2255 [0.2058, 0.2452]
+Proposed minus integrated, skewness, rho = 0.99, m = 6n, n = 600: 0.1335 [0.1184, 0.1486]
+Joint-quantile Wald, skewness, rho = 0.99, m = 6n, n = 300, t = 0.0: 0.0405
+Joint-quantile Wald, skewness, rho = 0.99, m = 6n, n = 300, t = 0.5: 0.2260
+Joint-quantile Wald, skewness, rho = 0.99, m = 6n, n = 600, t = 0.0: 0.0420
+Joint-quantile Wald, skewness, rho = 0.99, m = 6n, n = 600, t = 0.5: 0.4505
+Matched level, skewness, rho = 0.99, m = 6n, n = 300, proposed: 0.7260
+Matched level, skewness, rho = 0.99, m = 6n, n = 300, cdf_l2: 0.4890
+Matched level, skewness, rho = 0.99, m = 6n, n = 600, proposed: 0.9745
+Matched level, skewness, rho = 0.99, m = 6n, n = 600, cdf_l2: 0.8445
+Matched level, achieved null rate on held-out mechanisms 3-4, n = 300, proposed: 0.0475
+Matched level, achieved null rate on held-out mechanisms 3-4, n = 300, cdf_l2: 0.0480
+Matched level, achieved null rate on held-out mechanisms 3-4, n = 600, proposed: 0.0510
+Matched level, achieved null rate on held-out mechanisms 3-4, n = 600, cdf_l2: 0.0495
+Study B, skewness, t = 0.5, m = 6n, n = 100, rho = 0.995: proposed 0.4535, best other 0.2435
+Study B, skewness, t = 0.5, m = 6n, n = 100, rho = 0.999: proposed 0.9885, best other 0.6965
+Study B, pooled proposed null, m = 6n: 0.0413 to 0.0492
+Study B, pooled null, m = n, rho = 0.999, n = 100: 0.0788 to 0.5785; proposed 0.5077
+Study B, pooled proposed null, m = n, rho = 0.999, n = 300: 0.1452
+Study B, pooled proposed null, m = n, rho = 0.999, n = 600: 0.0843
+Study C, reported_covers: range 0.9080 to 0.9635, mean 0.9477 over 144 settings
+Study C, wald_covers: range 0.5420 to 0.9635, mean 0.8705 over 144 settings
+Study C, triangle_covers: range 0.9225 to 1.0000, mean 0.9833 over 144 settings
+Study C, band_covers: range 0.9100 to 0.9625, mean 0.9477 over 144 settings
+Study C, band_excludes_zero: range 0.0390 to 1.0000, mean 0.4164 over 144 settings
+Study C, band_sign_error: range 0.0065 to 0.0845, mean 0.0279 over 144 settings
+Study C, reject: range 0.0380 to 1.0000, mean 0.4878 over 144 settings

@@ -1,0 +1,4 @@
+"setting","density_bandwidth","kernel_sigmas","seed","normal_draws"
+"primary",0.5,"0.5;1;2;4",667,100000
+"narrower_density",0.25,"0.5;1;2;4",667,100000
+"wider_density",1,"0.5;1;2;4",667,100000

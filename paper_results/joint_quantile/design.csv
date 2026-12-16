@@ -1,0 +1,17 @@
+cell_id,family,n,m,ratio,alternative,regime,C,rate,delta,variant,rank_margin,copula_control,copula_treated,kernel_multiplier,density_multiplier,study,treated_law,mechanism,depletion
+confirm_101,shape,300,300,1,null,skewness_null,0,0,0,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0
+confirm_103,shape,300,300,1,polynomial_shape,skewness_change,0.5,0,0.5,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0.5
+confirm_105,shape,300,300,1,null,skewness_null,0,0,0,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0
+confirm_107,shape,300,300,1,polynomial_shape,skewness_change,0.5,0,0.5,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0.5
+confirm_113,shape,300,1800,6,null,skewness_null,0,0,0,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0
+confirm_115,shape,300,1800,6,polynomial_shape,skewness_change,0.5,0,0.5,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0.5
+confirm_117,shape,300,1800,6,null,skewness_null,0,0,0,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0
+confirm_119,shape,300,1800,6,polynomial_shape,skewness_change,0.5,0,0.5,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0.5
+confirm_125,shape,600,600,1,null,skewness_null,0,0,0,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0
+confirm_127,shape,600,600,1,polynomial_shape,skewness_change,0.5,0,0.5,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0.5
+confirm_129,shape,600,600,1,null,skewness_null,0,0,0,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0
+confirm_131,shape,600,600,1,polynomial_shape,skewness_change,0.5,0,0.5,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0.5
+confirm_137,shape,600,3600,6,null,skewness_null,0,0,0,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0
+confirm_139,shape,600,3600,6,polynomial_shape,skewness_change,0.5,0,0.5,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0.5
+confirm_141,shape,600,3600,6,null,skewness_null,0,0,0,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0
+confirm_143,shape,600,3600,6,polynomial_shape,skewness_change,0.5,0,0.5,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0.5

@@ -1,0 +1,15 @@
+/results/
+/publication/
+/tmp/
+/data_analysis/results/
+/data_analysis/figures/
+/data_analysis/data/*
+!/data_analysis/data/README.md
+!/data_analysis/data/SHA256SUMS
+/simulation/bootstrap_band/data/
+*.log
+*.err
+!/smoke_outputs/logs/*.log
+.Rhistory
+.RData
+.DS_Store

@@ -1,0 +1,8 @@
+PASS: starting-wage response, original Stata floats and ownership groups retained.
+PASS: 243 franchise control pairs and 127 company pairs; fixed kernel, seed and density settings.
+PASS: revised integer-rank map equals the empirical generalized inverse.
+PASS: revised mapped values and statistic invariant to all three planned row orders.
+PASS: full and exact-QR covariance spectra agree, with all positive production eigenvalues retained.
+PASS: Q statistic and mixture weights use the same normalization.
+PASS: original normal-simulation draw count and tail arithmetic retained.
+These numerical checks do not establish continuous-reference applicability or a causal interpretation.

@@ -1,0 +1,8 @@
+additive 1 boot_ks cut=0.443 null=0.0510 power=0.1600
+additive 1 boot_cvm cut=0.518 null=0.0500 power=0.2095
+additive 6 boot_ks cut=0.536 null=0.0500 power=0.3260
+additive 6 boot_cvm cut=0.676 null=0.0500 power=0.6075
+nonlinear 1 boot_ks cut=0.356 null=0.0505 power=0.1295
+nonlinear 1 boot_cvm cut=0.480 null=0.0505 power=0.1975
+nonlinear 6 boot_ks cut=0.548 null=0.0500 power=0.3550
+nonlinear 6 boot_cvm cut=0.654 null=0.0500 power=0.5700

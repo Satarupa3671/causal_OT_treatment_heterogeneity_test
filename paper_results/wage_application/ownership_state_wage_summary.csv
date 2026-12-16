@@ -1,0 +1,5 @@
+"ownership","state","n","before_mean","after_mean","after_minimum","after_maximum","after_below_5_05","after_at_5_05"
+"franchise_owned","PA",44,4.52204544977708,4.54386364329945,4.25,6.25,42,1
+"franchise_owned","NJ",199,4.59467336041245,5.08195996883526,5,5.75,1,176
+"company_owned","PA",24,4.88208333651225,4.75666666030884,4.25,5.25,23,0
+"company_owned","NJ",103,4.65563105610968,5.08155356564568,5.05000019073486,5.5,0,92

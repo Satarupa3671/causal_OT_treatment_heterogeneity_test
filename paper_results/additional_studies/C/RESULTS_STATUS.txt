@@ -1,0 +1,16 @@
+Study: C
+Profile: C_paper
+Fingerprint: 13786bf78370e448ef73a2e2424e4ffc
+R: R version 4.6.2 (2026-10-29)
+Master seed: 50361121
+Replications per cell: 2000
+Reference draws (Gaussian / chi-square): 4999 / 4999
+Cells in design: 144 ; selected in the last run: 144
+Checkpoint tasks completed: 14400 of 14400
+All applicable cell-method results complete: TRUE
+Method rows: 288000 ; errors: 0 ; unsupported: 0
+reported interval: lower endpoint max(0, V - z sigma_hat/sqrt(omega)) if the test rejects, else 0 (Prop. S.5.19(i));
+wald interval: V +- z sigma_hat/sqrt(omega) (Theorem 3.11, valid for T > 0); triangle: Prop. S.5.19(ii).
+band: f_nm +- c/sqrt(omega) on 201 points over [3-L-1, 3+L+1]; coverage is simultaneous coverage of the true f0.
+Truth f0 and T by 200-node Gauss-Legendre quadrature from the population densities (validated against Monte Carlo).
+STATUS: COMPLETE

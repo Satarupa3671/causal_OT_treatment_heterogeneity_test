@@ -1,0 +1,5 @@
+"method","label","weight","covered_by_proposition_S512"
+"energy","Energy distance (W = Lebesgue)","Lebesgue measure","yes"
+"cvm_obs","Cramer-von Mises, plug-in weight dF_obs (classical)","empirical observed follow-up law (random)","no: W must be a fixed measure; plug-in weight is outside the literal statement"
+"cvm_normal","Cramer-von Mises, fixed weight N(3,1)","N(3,1) density (known control follow-up law)","yes"
+"laplace","Laplace kernel (widths 0.5,1,2,4)","Lebesgue measure via T of Prop. S.5.12(d)","yes, via Prop. S.5.12(b)-(d); the multiscale average of four Laplace kernels by linearity of T"

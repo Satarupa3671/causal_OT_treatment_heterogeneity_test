@@ -1,0 +1,366 @@
+
+================ Stage 2 ( smoke ) ================
+
+>> simulation/transport_check : Rscript --vanilla tests/validate_package.R 
+Selected 4 cells, 8 chunks; 8 pending; 1 cores.
+Saved smoke_001 chunk 1 (1 replicates; 0 method errors).
+Saved smoke_001 chunk 2 (1 replicates; 0 method errors).
+Saved smoke_008 chunk 1 (1 replicates; 0 method errors).
+Saved smoke_008 chunk 2 (1 replicates; 0 method errors).
+Saved smoke_009 chunk 1 (1 replicates; 0 method errors).
+Saved smoke_009 chunk 2 (1 replicates; 0 method errors).
+Saved smoke_016 chunk 1 (1 replicates; 0 method errors).
+Saved smoke_016 chunk 2 (1 replicates; 0 method errors).
+Summarized 56 method rows; 0 errors; 28 complete cell-method results.
+Selected 4 cells, 8 chunks; 8 pending; 2 cores.
+Saved smoke_001 chunk 1 (1 replicates; 0 method errors).
+Saved smoke_001 chunk 2 (1 replicates; 0 method errors).
+Saved smoke_008 chunk 1 (1 replicates; 0 method errors).
+Saved smoke_008 chunk 2 (1 replicates; 0 method errors).
+Saved smoke_009 chunk 2 (1 replicates; 0 method errors).
+Saved smoke_009 chunk 1 (1 replicates; 0 method errors).
+Saved smoke_016 chunk 2 (1 replicates; 0 method errors).
+Saved smoke_016 chunk 1 (1 replicates; 0 method errors).
+Summarized 56 method rows; 0 errors; 28 complete cell-method results.
+PASS: inverse, densities, exact null and moments, frozen-test agreement, known-map weights, Wald quadratic form/singular guard, design, serial/parallel checkpoints and exact seed replay.
+
+>> simulation/transport_check : Rscript --vanilla run_simulation.R --profile smoke --cores 4 --output <repository>/results/smoke/transport_check --reps 2 
+Selected 16 cells, 16 chunks; 16 pending; 4 cores.
+Saved smoke_001 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_003 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_002 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_004 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_005 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_007 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_006 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_008 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_009 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_011 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_010 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_012 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_013 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_015 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_014 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_016 chunk 1 (2 replicates; 0 method errors).
+Summarized 224 method rows; 0 errors; 112 complete cell-method results.
+
+>> simulation/transport_check : Rscript --vanilla workflow/collect_results.R <repository>/results/smoke/transport_check 
+Summarized 224 method rows; 0 errors; 112 complete cell-method results.
+Complete cells/methods: 112 / 112 
+Finished stage 2.
+
+================ Stage 3 ( smoke ) ================
+
+>> simulation/additional_studies : Rscript --vanilla tests/validate_package.R --report <repository>/results/smoke/additional_studies/validation_report.txt 
+Package root: <repository>/simulation/additional_studies 
+R: R version 4.4.2 (2024-10-31); platform aarch64-apple-darwin20; BLAS /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRblas.0.dylib 
+PASS: frozen simulation sources are byte copies of the stored confirmation sources (md5) 
+application/ (Study D) not included; its file check is skipped. 
+Stored run: R version 4.6.1 (2026-06-24); BLAS /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
+PASS: Study A uses the frozen 216-cell design, 2,000 replications, 4,999 draws, master seed 30361115 
+PASS: independently recomputed generator/proposed/comparison seeds equal the stored seed plan (8 cells x 4 replications) 
+PASS: extended seed plan leaves the frozen components unchanged 
+PASS: new-method substreams differ from every frozen substream 
+PASS: new-method stream of design cell i is stream nrow(design)+i of the master seed, one substream per replication 
+  [seeds: 0.3 s] 
+PASS: every recomputed record has a stored counterpart 
+Reproduction: 192 stored records (6144 fields); 5214 fields identical as stored CSV text (84.86%). 
+  data columns: 94.27% text-identical, max relative difference 8.26e-13 
+  reference-draw fields: p-values identical in 85 of 192 records, decisions identical in 192 of 192, numeig identical in 135 of 192 
+REPRODUCTION: identical panels and data-determined statistics (to floating-point roundoff). Reference draws are platform dependent: the frozen code draws one variable per strictly positive computed eigenvalue (proposed) and multiplies normals by LAPACK eigenvectors, whose signs are arbitrary (cdf, qte, cdf_l2). They are bit-reproducible on the stored platform (R 4.6.1, x86_64 Linux, OpenBLAS); elsewhere the reference laws are the same and only Monte Carlo realizations differ. 
+PASS: regenerated panels and all data-determined fields equal the stored records (integers exactly, reals to relative 1e-9) 
+PASS: new methods run on every reproduced panel 
+  [reproduction: 50.5 s] 
+PASS: exact energy / CvM statistics equal brute-force quadrature and the direct atom formula 
+PASS: Prop. S.5.12(d): ||T F_diff||^2 from the representation equals the Laplace-kernel V^2 (rel. 1e-3) 
+PASS: cumulative-sum triangular density equals the frozen estimator 
+PASS: reference draws do not depend on the draw chunk size 
+  energy     trace exact 0.330953 (MC 0.331131) vs eigen 0.330907; q95 direct 1.35391 vs eigen 1.36447 
+PASS: energy: Gaussian reference law agrees with an independent eigen-decomposition of the covariance 
+PASS: energy: exact trace agrees with the eigen-decomposition 
+  cvm_normal trace exact 0.117324 (MC 0.117392) vs eigen 0.117308; q95 direct 0.48694 vs eigen 0.49019 
+PASS: cvm_normal: Gaussian reference law agrees with an independent eigen-decomposition of the covariance 
+PASS: cvm_normal: exact trace agrees with the eigen-decomposition 
+  laplace    trace exact 0.470672 (MC 0.470672) vs eigen 0.470221; q95 direct 1.80931 vs eigen 1.80371 
+PASS: laplace: Gaussian reference law agrees with an independent eigen-decomposition of the covariance 
+  [new-method law: 5.9 s] 
+  convergence energy     critical 400/2000 vs 800/8000: rel 3.69e-07; trace rel 5.15e-07 
+  convergence cvm_obs    critical 400/2000 vs 800/8000: rel 0.00e+00; trace rel 0.00e+00 
+  convergence cvm_normal critical 400/2000 vs 800/8000: rel 6.71e-07; trace rel 4.96e-07 
+  convergence laplace    critical 400/2000 vs 800/8000: rel 1.68e-05; trace rel 1.90e-05 
+PASS: default grid (400 Laplace cells, 2,000 quadrature nodes) is converged (rel. < 0.2% vs 800/8,000) 
+  [convergence: 1.6 s] 
+PASS: Study C test from the fit is identical to frozen proposed_test() 
+PASS: sigma_hat equals the quadratic form computed through point evaluations and derivatives of f_nm 
+PASS: band draws use a reduced representation with exactly the covariance of the n+m feature formula 
+PASS: witness function f_nm evaluated on the grid 
+ mechanism intensity T_quadrature T_quadrature_400 T_monte_carlo      T_mc_se
+         2      0.50 0.0127429531     0.0127429531  0.0127409292 1.638188e-05
+         2      0.75 0.0286716445     0.0286716445  0.0286573132 3.410708e-05
+         3      0.50 0.0001549638     0.0001549638  0.0001548294 2.725079e-07
+         3      0.75 0.0003486686     0.0003486686  0.0003483374 6.136988e-07
+         4      0.50 0.0012830941     0.0012830941  0.0012884846 3.280974e-06
+         4      0.75 0.0028869618     0.0028869618  0.0028989418 7.351649e-06
+ max_f0_adaptive_diff max_f0_mc_z
+         4.996004e-16   0.9898321
+         7.667478e-16   1.2235926
+         6.348004e-17   1.8784807
+         1.356879e-16   1.8599499
+         9.354496e-16   0.9442509
+         1.419871e-15   1.0654396
+PASS: truth by Gauss-Legendre is converged (200 vs 400 nodes) and equals adaptive integration 
+PASS: truth f0 and T by quadrature agree with a large Monte Carlo (|z| < 4.5) 
+  [section 3.7: 57.0 s] 
+PASS: Study B (144 cells, rho .995/.999) and Study C (144 cells) designs 
+PASS: Studies B and C use master seeds distinct from each other and from every earlier study 
+ALL CHECKS PASSED 
+
+>> simulation/additional_studies : Rscript --vanilla run_simulation.R --study A --profile smoke --cores 4 --output <repository>/results/smoke/additional_studies/A 
+Selected 4 cells, 12 chunks; 12 pending; 4 cores.
+Saved confirm_012 chunk 1 (1 replicates; 0 method errors).
+Saved confirm_012 chunk 2 (1 replicates; 0 method errors).
+Saved confirm_012 chunk 3 (1 replicates; 0 method errors).
+Saved confirm_093 chunk 1 (1 replicates; 0 method errors).
+Saved confirm_093 chunk 3 (1 replicates; 0 method errors).
+Saved confirm_093 chunk 2 (1 replicates; 0 method errors).
+Saved confirm_119 chunk 1 (1 replicates; 0 method errors).
+Saved confirm_119 chunk 2 (1 replicates; 0 method errors).
+Saved confirm_119 chunk 3 (1 replicates; 0 method errors).
+Saved confirm_213 chunk 1 (1 replicates; 0 method errors).
+Saved confirm_213 chunk 2 (1 replicates; 0 method errors).
+Saved confirm_213 chunk 3 (1 replicates; 0 method errors).
+Summarized 120 method rows; 0 errors; 36 complete cell-method results.
+
+>> simulation/additional_studies : Rscript --vanilla workflow/collect_study.R --study A --output <repository>/results/smoke/additional_studies/A 
+Summarized 120 method rows; 0 errors; 36 complete cell-method results.
+Study: A
+Profile: A_smoke
+Fingerprint: a116ba4e4f61d60e564f8c7815324697
+R: R version 4.4.2 (2024-10-31)
+Master seed: 30361115
+Replications per cell: 3
+Reference draws (Gaussian / chi-square): 199 / 199
+Cells in design: 216 ; selected in the last run: 4
+Checkpoint tasks completed: 12 of 648
+All applicable cell-method results complete: FALSE
+Method rows: 120 ; errors: 0 ; unsupported: 0
+Existing methods vs stored summary: not comparable (bounded profile with fewer replications or draws).
+New methods: energy (W = Lebesgue), cvm_normal (W = N(3,1)) and laplace are covered by Prop. S.5.12;
+cvm_obs uses the random plug-in weight dF_obs and is outside the literal statement (fixed W).
+Rejection differences in paired_differences.csv are comparison minus proposed (frozen convention);
+paired_proposed_minus_comparison.csv gives proposed minus comparison with reversed intervals.
+omit_control is inapplicable in these mechanism cells (frozen runner): its rows are status 'unavailable'.
+STATUS: PARTIAL (bounded profile or unfinished run)
+Finished stage 3.
+
+================ Stage 4 ( smoke ) ================
+
+>> simulation/additional_studies : Rscript --vanilla tests/validate_package.R --report <repository>/results/smoke/additional_studies/validation_report.txt 
+Package root: <repository>/simulation/additional_studies 
+R: R version 4.4.2 (2024-10-31); platform aarch64-apple-darwin20; BLAS /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRblas.0.dylib 
+PASS: frozen simulation sources are byte copies of the stored confirmation sources (md5) 
+application/ (Study D) not included; its file check is skipped. 
+Stored run: R version 4.6.1 (2026-06-24); BLAS /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
+PASS: Study A uses the frozen 216-cell design, 2,000 replications, 4,999 draws, master seed 30361115 
+PASS: independently recomputed generator/proposed/comparison seeds equal the stored seed plan (8 cells x 4 replications) 
+PASS: extended seed plan leaves the frozen components unchanged 
+PASS: new-method substreams differ from every frozen substream 
+PASS: new-method stream of design cell i is stream nrow(design)+i of the master seed, one substream per replication 
+  [seeds: 0.3 s] 
+PASS: every recomputed record has a stored counterpart 
+Reproduction: 192 stored records (6144 fields); 5214 fields identical as stored CSV text (84.86%). 
+  data columns: 94.27% text-identical, max relative difference 8.26e-13 
+  reference-draw fields: p-values identical in 85 of 192 records, decisions identical in 192 of 192, numeig identical in 135 of 192 
+REPRODUCTION: identical panels and data-determined statistics (to floating-point roundoff). Reference draws are platform dependent: the frozen code draws one variable per strictly positive computed eigenvalue (proposed) and multiplies normals by LAPACK eigenvectors, whose signs are arbitrary (cdf, qte, cdf_l2). They are bit-reproducible on the stored platform (R 4.6.1, x86_64 Linux, OpenBLAS); elsewhere the reference laws are the same and only Monte Carlo realizations differ. 
+PASS: regenerated panels and all data-determined fields equal the stored records (integers exactly, reals to relative 1e-9) 
+PASS: new methods run on every reproduced panel 
+  [reproduction: 52.2 s] 
+PASS: exact energy / CvM statistics equal brute-force quadrature and the direct atom formula 
+PASS: Prop. S.5.12(d): ||T F_diff||^2 from the representation equals the Laplace-kernel V^2 (rel. 1e-3) 
+PASS: cumulative-sum triangular density equals the frozen estimator 
+PASS: reference draws do not depend on the draw chunk size 
+  energy     trace exact 0.330953 (MC 0.331131) vs eigen 0.330907; q95 direct 1.35391 vs eigen 1.36447 
+PASS: energy: Gaussian reference law agrees with an independent eigen-decomposition of the covariance 
+PASS: energy: exact trace agrees with the eigen-decomposition 
+  cvm_normal trace exact 0.117324 (MC 0.117392) vs eigen 0.117308; q95 direct 0.48694 vs eigen 0.49019 
+PASS: cvm_normal: Gaussian reference law agrees with an independent eigen-decomposition of the covariance 
+PASS: cvm_normal: exact trace agrees with the eigen-decomposition 
+  laplace    trace exact 0.470672 (MC 0.470672) vs eigen 0.470221; q95 direct 1.80931 vs eigen 1.80371 
+PASS: laplace: Gaussian reference law agrees with an independent eigen-decomposition of the covariance 
+  [new-method law: 5.8 s] 
+  convergence energy     critical 400/2000 vs 800/8000: rel 3.69e-07; trace rel 5.15e-07 
+  convergence cvm_obs    critical 400/2000 vs 800/8000: rel 0.00e+00; trace rel 0.00e+00 
+  convergence cvm_normal critical 400/2000 vs 800/8000: rel 6.71e-07; trace rel 4.96e-07 
+  convergence laplace    critical 400/2000 vs 800/8000: rel 1.68e-05; trace rel 1.90e-05 
+PASS: default grid (400 Laplace cells, 2,000 quadrature nodes) is converged (rel. < 0.2% vs 800/8,000) 
+  [convergence: 1.5 s] 
+PASS: Study C test from the fit is identical to frozen proposed_test() 
+PASS: sigma_hat equals the quadratic form computed through point evaluations and derivatives of f_nm 
+PASS: band draws use a reduced representation with exactly the covariance of the n+m feature formula 
+PASS: witness function f_nm evaluated on the grid 
+ mechanism intensity T_quadrature T_quadrature_400 T_monte_carlo      T_mc_se
+         2      0.50 0.0127429531     0.0127429531  0.0127409292 1.638188e-05
+         2      0.75 0.0286716445     0.0286716445  0.0286573132 3.410708e-05
+         3      0.50 0.0001549638     0.0001549638  0.0001548294 2.725079e-07
+         3      0.75 0.0003486686     0.0003486686  0.0003483374 6.136988e-07
+         4      0.50 0.0012830941     0.0012830941  0.0012884846 3.280974e-06
+         4      0.75 0.0028869618     0.0028869618  0.0028989418 7.351649e-06
+ max_f0_adaptive_diff max_f0_mc_z
+         4.996004e-16   0.9898321
+         7.667478e-16   1.2235926
+         6.348004e-17   1.8784807
+         1.356879e-16   1.8599499
+         9.354496e-16   0.9442509
+         1.419871e-15   1.0654396
+PASS: truth by Gauss-Legendre is converged (200 vs 400 nodes) and equals adaptive integration 
+PASS: truth f0 and T by quadrature agree with a large Monte Carlo (|z| < 4.5) 
+  [section 3.7: 59.5 s] 
+PASS: Study B (144 cells, rho .995/.999) and Study C (144 cells) designs 
+PASS: Studies B and C use master seeds distinct from each other and from every earlier study 
+ALL CHECKS PASSED 
+
+>> simulation/additional_studies : Rscript --vanilla run_simulation.R --study B --profile smoke --cores 4 --output <repository>/results/smoke/additional_studies/B 
+Selected 4 cells, 12 chunks; 12 pending; 4 cores.
+Saved B_smoke_001 chunk 1 (1 replicates; 0 method errors).
+Saved B_smoke_001 chunk 2 (1 replicates; 0 method errors).
+Saved B_smoke_001 chunk 3 (1 replicates; 0 method errors).
+Saved B_smoke_002 chunk 1 (1 replicates; 0 method errors).
+Saved B_smoke_002 chunk 2 (1 replicates; 0 method errors).
+Saved B_smoke_003 chunk 1 (1 replicates; 0 method errors).
+Saved B_smoke_002 chunk 3 (1 replicates; 0 method errors).
+Saved B_smoke_003 chunk 2 (1 replicates; 0 method errors).
+Saved B_smoke_003 chunk 3 (1 replicates; 0 method errors).
+Saved B_smoke_004 chunk 1 (1 replicates; 0 method errors).
+Saved B_smoke_004 chunk 2 (1 replicates; 0 method errors).
+Saved B_smoke_004 chunk 3 (1 replicates; 0 method errors).
+Summarized 120 method rows; 0 errors; 36 complete cell-method results.
+
+>> simulation/additional_studies : Rscript --vanilla workflow/collect_study.R --study B --output <repository>/results/smoke/additional_studies/B 
+Summarized 120 method rows; 0 errors; 36 complete cell-method results.
+Study: B
+Profile: B_smoke
+Fingerprint: f86453acda66f16ebe8800513312ebec
+R: R version 4.4.2 (2024-10-31)
+Master seed: 50361122
+Replications per cell: 3
+Reference draws (Gaussian / chi-square): 199 / 199
+Cells in design: 4 ; selected in the last run: 4
+Checkpoint tasks completed: 12 of 12
+All applicable cell-method results complete: TRUE
+Method rows: 120 ; errors: 0 ; unsupported: 0
+New methods: energy (W = Lebesgue), cvm_normal (W = N(3,1)) and laplace are covered by Prop. S.5.12;
+cvm_obs uses the random plug-in weight dF_obs and is outside the literal statement (fixed W).
+Rejection differences in paired_differences.csv are comparison minus proposed (frozen convention);
+paired_proposed_minus_comparison.csv gives proposed minus comparison with reversed intervals.
+omit_control is inapplicable in these mechanism cells (frozen runner): its rows are status 'unavailable'.
+STATUS: COMPLETE
+Finished stage 4.
+
+================ Stage 5 ( smoke ) ================
+
+>> simulation/additional_studies : Rscript --vanilla tests/validate_package.R --report <repository>/results/smoke/additional_studies/validation_report.txt 
+Package root: <repository>/simulation/additional_studies 
+R: R version 4.4.2 (2024-10-31); platform aarch64-apple-darwin20; BLAS /Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/lib/libRblas.0.dylib 
+PASS: frozen simulation sources are byte copies of the stored confirmation sources (md5) 
+application/ (Study D) not included; its file check is skipped. 
+Stored run: R version 4.6.1 (2026-06-24); BLAS /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
+PASS: Study A uses the frozen 216-cell design, 2,000 replications, 4,999 draws, master seed 30361115 
+PASS: independently recomputed generator/proposed/comparison seeds equal the stored seed plan (8 cells x 4 replications) 
+PASS: extended seed plan leaves the frozen components unchanged 
+PASS: new-method substreams differ from every frozen substream 
+PASS: new-method stream of design cell i is stream nrow(design)+i of the master seed, one substream per replication 
+  [seeds: 0.3 s] 
+PASS: every recomputed record has a stored counterpart 
+Reproduction: 192 stored records (6144 fields); 5214 fields identical as stored CSV text (84.86%). 
+  data columns: 94.27% text-identical, max relative difference 8.26e-13 
+  reference-draw fields: p-values identical in 85 of 192 records, decisions identical in 192 of 192, numeig identical in 135 of 192 
+REPRODUCTION: identical panels and data-determined statistics (to floating-point roundoff). Reference draws are platform dependent: the frozen code draws one variable per strictly positive computed eigenvalue (proposed) and multiplies normals by LAPACK eigenvectors, whose signs are arbitrary (cdf, qte, cdf_l2). They are bit-reproducible on the stored platform (R 4.6.1, x86_64 Linux, OpenBLAS); elsewhere the reference laws are the same and only Monte Carlo realizations differ. 
+PASS: regenerated panels and all data-determined fields equal the stored records (integers exactly, reals to relative 1e-9) 
+PASS: new methods run on every reproduced panel 
+  [reproduction: 52.1 s] 
+PASS: exact energy / CvM statistics equal brute-force quadrature and the direct atom formula 
+PASS: Prop. S.5.12(d): ||T F_diff||^2 from the representation equals the Laplace-kernel V^2 (rel. 1e-3) 
+PASS: cumulative-sum triangular density equals the frozen estimator 
+PASS: reference draws do not depend on the draw chunk size 
+  energy     trace exact 0.330953 (MC 0.331131) vs eigen 0.330907; q95 direct 1.35391 vs eigen 1.36447 
+PASS: energy: Gaussian reference law agrees with an independent eigen-decomposition of the covariance 
+PASS: energy: exact trace agrees with the eigen-decomposition 
+  cvm_normal trace exact 0.117324 (MC 0.117392) vs eigen 0.117308; q95 direct 0.48694 vs eigen 0.49019 
+PASS: cvm_normal: Gaussian reference law agrees with an independent eigen-decomposition of the covariance 
+PASS: cvm_normal: exact trace agrees with the eigen-decomposition 
+  laplace    trace exact 0.470672 (MC 0.470672) vs eigen 0.470221; q95 direct 1.80931 vs eigen 1.80371 
+PASS: laplace: Gaussian reference law agrees with an independent eigen-decomposition of the covariance 
+  [new-method law: 6.0 s] 
+  convergence energy     critical 400/2000 vs 800/8000: rel 3.69e-07; trace rel 5.15e-07 
+  convergence cvm_obs    critical 400/2000 vs 800/8000: rel 0.00e+00; trace rel 0.00e+00 
+  convergence cvm_normal critical 400/2000 vs 800/8000: rel 6.71e-07; trace rel 4.96e-07 
+  convergence laplace    critical 400/2000 vs 800/8000: rel 1.68e-05; trace rel 1.90e-05 
+PASS: default grid (400 Laplace cells, 2,000 quadrature nodes) is converged (rel. < 0.2% vs 800/8,000) 
+  [convergence: 1.6 s] 
+PASS: Study C test from the fit is identical to frozen proposed_test() 
+PASS: sigma_hat equals the quadratic form computed through point evaluations and derivatives of f_nm 
+PASS: band draws use a reduced representation with exactly the covariance of the n+m feature formula 
+PASS: witness function f_nm evaluated on the grid 
+ mechanism intensity T_quadrature T_quadrature_400 T_monte_carlo      T_mc_se
+         2      0.50 0.0127429531     0.0127429531  0.0127409292 1.638188e-05
+         2      0.75 0.0286716445     0.0286716445  0.0286573132 3.410708e-05
+         3      0.50 0.0001549638     0.0001549638  0.0001548294 2.725079e-07
+         3      0.75 0.0003486686     0.0003486686  0.0003483374 6.136988e-07
+         4      0.50 0.0012830941     0.0012830941  0.0012884846 3.280974e-06
+         4      0.75 0.0028869618     0.0028869618  0.0028989418 7.351649e-06
+ max_f0_adaptive_diff max_f0_mc_z
+         4.996004e-16   0.9898321
+         7.667478e-16   1.2235926
+         6.348004e-17   1.8784807
+         1.356879e-16   1.8599499
+         9.354496e-16   0.9442509
+         1.419871e-15   1.0654396
+PASS: truth by Gauss-Legendre is converged (200 vs 400 nodes) and equals adaptive integration 
+PASS: truth f0 and T by quadrature agree with a large Monte Carlo (|z| < 4.5) 
+  [section 3.7: 58.0 s] 
+PASS: Study B (144 cells, rho .995/.999) and Study C (144 cells) designs 
+PASS: Studies B and C use master seeds distinct from each other and from every earlier study 
+ALL CHECKS PASSED 
+
+>> simulation/additional_studies : Rscript --vanilla run_simulation.R --study C --profile smoke --cores 4 --output <repository>/results/smoke/additional_studies/C 
+Selected 2 cells, 6 chunks; 6 pending; 4 cores.
+Saved C_smoke_001 chunk 1 (1 replicates; 0 method errors).
+Saved C_smoke_001 chunk 2 (1 replicates; 0 method errors).
+Saved C_smoke_001 chunk 3 (1 replicates; 0 method errors).
+Saved C_smoke_002 chunk 1 (1 replicates; 0 method errors).
+Saved C_smoke_002 chunk 2 (1 replicates; 0 method errors).
+Saved C_smoke_002 chunk 3 (1 replicates; 0 method errors).
+Summarized 6 method rows; 0 errors; 2 complete cell-method results.
+
+>> simulation/additional_studies : Rscript --vanilla workflow/collect_study.R --study C --output <repository>/results/smoke/additional_studies/C 
+Summarized 6 method rows; 0 errors; 2 complete cell-method results.
+Study: C
+Profile: C_smoke
+Fingerprint: 81967354f4ec74f936c5bf4e7b8839a6
+R: R version 4.4.2 (2024-10-31)
+Master seed: 50361123
+Replications per cell: 3
+Reference draws (Gaussian / chi-square): 199 / 199
+Cells in design: 2 ; selected in the last run: 2
+Checkpoint tasks completed: 6 of 6
+All applicable cell-method results complete: TRUE
+Method rows: 6 ; errors: 0 ; unsupported: 0
+reported interval: lower endpoint max(0, V - z sigma_hat/sqrt(omega)) if the test rejects, else 0 (Prop. S.5.19(i));
+wald interval: V +- z sigma_hat/sqrt(omega) (Theorem 3.11, valid for T > 0); triangle: Prop. S.5.19(ii).
+band: f_nm +- c/sqrt(omega) on 201 points over [3-L-1, 3+L+1]; coverage is simultaneous coverage of the true f0.
+Truth f0 and T by 200-node Gauss-Legendre quadrature from the population densities (validated against Monte Carlo).
+STATUS: COMPLETE
+Finished stage 5.
+
+================ Stage 6 ( smoke ) ================
+
+Skipping stage 6 in smoke mode. Stage 6 needs the full results of earlier stages; missing:
+  results/smoke/main_study/confirm/manifest.rds
+  results/smoke/main_study/confirm/raw.csv.gz 
+
+================ Stage 7 ( smoke ) ================
+
+Skipping stage 7 in smoke mode. Stage 7 needs the full results of earlier stages; missing:
+  results/smoke/main_study/confirm/manifest.rds
+  results/smoke/main_study/confirm/raw.csv.gz
+  results/smoke/joint_quantile/joint_quantile_raw.csv 

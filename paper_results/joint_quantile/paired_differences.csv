@@ -1,0 +1,17 @@
+cell_id,difference,standard_error,lower,upper,family,n,m,ratio,alternative,regime,C,rate,delta,variant,rank_margin,copula_control,copula_treated,kernel_multiplier,density_multiplier,study,treated_law,mechanism,depletion
+confirm_101,0.0025,0.00522115937820574,-0.00773328433882679,0.0127332843388268,shape,300,300,1,null,skewness_null,0,0,0,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0
+confirm_103,0.004,0.00595900619880855,-0.00767943753331568,0.0156794375333157,shape,300,300,1,polynomial_shape,skewness_change,0.5,0,0.5,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0.5
+confirm_105,-0.0065,0.00657651125218585,-0.0193897251982067,0.00638972519820667,shape,300,300,1,null,skewness_null,0,0,0,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0
+confirm_107,0.1255,0.0106972936318268,0.10453368974957,0.14646631025043,shape,300,300,1,polynomial_shape,skewness_change,0.5,0,0.5,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0.5
+confirm_113,0.009,0.0056102796382006,-0.00199594603407158,0.0199959460340716,shape,300,1800,6,null,skewness_null,0,0,0,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0
+confirm_115,0.012,0.00761294808134448,-0.00292110405560849,0.0269211040556085,shape,300,1800,6,polynomial_shape,skewness_change,0.5,0,0.5,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0.5
+confirm_117,0.0105,0.00638084889464635,-0.00200623402429906,0.0230062340242991,shape,300,1800,6,null,skewness_null,0,0,0,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0
+confirm_119,0.4955,0.0121886897195122,0.471610607131022,0.519389392868978,shape,300,1800,6,polynomial_shape,skewness_change,0.5,0,0.5,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0.5
+confirm_125,-5e-04,0.00554664381665292,-0.0113712221157115,0.0103712221157115,shape,600,600,1,null,skewness_null,0,0,0,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0
+confirm_127,-0.0105,0.00697991651936541,-0.0241803849930524,0.00318038499305237,shape,600,600,1,polynomial_shape,skewness_change,0.5,0,0.5,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0.5
+confirm_129,-0.005,0.00628547958606278,-0.0173193136142448,0.00731931361424477,shape,600,600,1,null,skewness_null,0,0,0,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0
+confirm_131,0.334,0.0123003109238917,0.309891833590528,0.358108166409472,shape,600,600,1,polynomial_shape,skewness_change,0.5,0,0.5,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0.5
+confirm_137,0.0085,0.00554339603670987,-0.00236485658399341,0.0193648565839934,shape,600,3600,6,null,skewness_null,0,0,0,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0
+confirm_139,0.044,0.00959573024941353,0.0251927143057879,0.0628072856942121,shape,600,3600,6,polynomial_shape,skewness_change,0.5,0,0.5,stable_repeated_outcomes,0.1,0.9,0.9,1,1,mechanism,continuous,3,0.5
+confirm_141,5e-04,0.00585380290958381,-0.01097324287538,0.01197324287538,shape,600,3600,6,null,skewness_null,0,0,0,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0
+confirm_143,0.5235,0.0112377497084272,0.501474415304207,0.545525584695793,shape,600,3600,6,polynomial_shape,skewness_change,0.5,0,0.5,very_stable_secondary_check,0.1,0.99,0.99,1,1,mechanism,continuous,3,0.5

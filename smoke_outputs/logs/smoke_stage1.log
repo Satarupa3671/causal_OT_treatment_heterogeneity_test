@@ -1,0 +1,27 @@
+
+================ Stage 1 ( smoke ) ================
+
+>> simulation/main_study : Rscript --vanilla tests/validate_package.R 
+PASS: polynomial laws, exact moments, null, covariance guard, quadratic reference, fixed design and independent phase seeds.
+
+>> simulation/main_study : Rscript --vanilla run_simulation.R --profile smoke --cores 4 --output <repository>/results/smoke/main_study/smoke 
+Selected 6 cells, 12 chunks; 12 pending; 4 cores.
+Saved smoke_001 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_001 chunk 2 (2 replicates; 0 method errors).
+Saved smoke_002 chunk 2 (2 replicates; 0 method errors).
+Saved smoke_002 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_003 chunk 2 (2 replicates; 0 method errors).
+Saved smoke_003 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_004 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_004 chunk 2 (2 replicates; 0 method errors).
+Saved smoke_005 chunk 1 (2 replicates; 0 method errors).
+Saved smoke_005 chunk 2 (2 replicates; 0 method errors).
+Saved smoke_006 chunk 2 (2 replicates; 0 method errors).
+Saved smoke_006 chunk 1 (2 replicates; 0 method errors).
+Summarized 144 method rows; 0 errors; 30 complete cell-method results.
+
+>> simulation/main_study : Rscript --vanilla workflow/collect_paper_results.R --output <repository>/results/smoke/main_study --profiles smoke 
+Verified and collected profiles: smoke
+Collected results: <repository>/results/smoke/main_study/diagnostic
+Transfer archive: <repository>/results/smoke/diagnostic_results.tar.gz
+Finished stage 1.

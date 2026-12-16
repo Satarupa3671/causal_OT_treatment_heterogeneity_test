@@ -1,0 +1,18 @@
+Study: A
+Profile: A_confirm
+Fingerprint: 549f50b8388663435d57d5a1c749045f
+R: R version 4.6.2 (2026-10-29)
+Master seed: 30361115
+Replications per cell: 2000
+Reference draws (Gaussian / chi-square): 4999 / 4999
+Cells in design: 216 ; selected in the last run: 216
+Checkpoint tasks completed: 21600 of 21600
+All applicable cell-method results complete: TRUE
+Method rows: 4320000 ; errors: 0 ; unsupported: 0
+Existing methods vs stored confirmation summary: rejection counts equal in 501 of 1080 complete cell-method results (max |difference| 14).
+New methods: energy (W = Lebesgue), cvm_normal (W = N(3,1)) and laplace are covered by Prop. S.5.12;
+cvm_obs uses the random plug-in weight dF_obs and is outside the literal statement (fixed W).
+Rejection differences in paired_differences.csv are comparison minus proposed (frozen convention);
+paired_proposed_minus_comparison.csv gives proposed minus comparison with reversed intervals.
+omit_control is inapplicable in these mechanism cells (frozen runner): its rows are status 'unavailable'.
+STATUS: COMPLETE

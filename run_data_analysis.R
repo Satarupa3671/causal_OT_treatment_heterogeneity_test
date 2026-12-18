@@ -21,7 +21,7 @@ if (any(bad)) stop("These data files differ from the files used in the paper: ",
                    paste(names(expected)[bad], collapse = ", "))
 dir.create(file.path(app, "results"), showWarnings = FALSE)
 dir.create(file.path(app, "figures"), showWarnings = FALSE)
-for (s in c("run_application.R", "make_descriptives_and_figures.R", "check_application.R", "wage_checks.R")) {
+for (s in c("run_application.R", "make_descriptives_and_figures.R", "check_application.R", "wage_checks.R", "run_effect_size.R")) {
   cat("\n>> Rscript --vanilla data_analysis/", s, "\n", sep = "")
   status <- system2(file.path(R.home("bin"), "Rscript"), shQuote(c("--vanilla", file.path(app, s))))
   if (!identical(status, 0L)) stop(s, " failed with status ", status, ".")

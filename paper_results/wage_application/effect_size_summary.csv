@@ -1,0 +1,2 @@
+"V","sigma_hat","reported_lower","reported_upper","triangle_lower","triangle_upper","band_critical","band_halfwidth","band_excludes_zero","band_pvalue","band_draws","statistic"
+0.0762114230239164,0.202070746109911,0.0328456192039296,0.119577226843903,0.0280902780013506,0.124332568046482,0.198135347838344,0.0216949086810338,TRUE,0.001,9999,0.968898777407209

@@ -99,6 +99,7 @@ Each package in `simulation/` has a `run_*.R` driver, an `R/` folder with the me
 | Table G.1 (ownership by state) | `data_analysis/run_application.R` | wage application |
 | Simulation numbers quoted in Section 4 and Appendix F | `reporting/make_tables.R` (written to `simulation_numbers.txt`) | stages 1–7 |
 | Wage numbers quoted in Section 5 | `data_analysis/wage_checks.R` | wage application |
+| Wage interval and witness band (Section 5, Appendix G.2) | `data_analysis/run_effect_size.R` (copies in `paper_results/wage_application/effect_size_*.csv`) | wage application |
 
 ## Steps to reproduce the full outcome
 
